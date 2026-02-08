@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Github Pages Deploy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <img src="login.jpg" class="logo" alt="Logo">
+  <h1>Github Pages Deploy</h1>
+  <p>Web untuk deploy & meng-online-kan website lewat GitHub Pages</p>
+  <span class="badge">DEPLOY TOOL</span>
+</header>
+
+<main class="container">
+
+  <section class="card">
+    <h2>1️⃣ Informasi Repository</h2>
+
+    <input id="username" placeholder="Username GitHub">
+    <input id="repo" placeholder="Nama Repository">
+
+    <button onclick="checkRepo()">Cek Repository</button>
+    <button class="github-btn" onclick="openGitHub()">Buka GitHub</button>
+    <button class="pages-btn" onclick="openPages()">Buka Pages</button>
+    <button class="pages-check-btn" onclick="checkPages()">Cek Status Pages</button>
+
+    <p id="repoStatus"></p>
+    <p id="pagesStatus"></p>
+  </section>
+
+  <section class="card">
+    <h2>2️⃣ Checklist Deploy</h2>
+    <ul>
+      <li>✔ Repository Public</li>
+      <li>✔ File index.html ada</li>
+      <li>✔ Branch main / master</li>
+      <li>✔ GitHub Pages aktif</li>
+    </ul>
+    <button onclick="simulateDeploy()">Simulasikan Deploy</button>
+  </section>
+
+  <section class="card result">
+    <h2>3️⃣ Status Website</h2>
+    <p id="deployResult">Belum online</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 • Github Pages Deploy • by Vikkdigital</p>
+
+  <a class="wa-channel"
+     href="https://whatsapp.com/channel/0029Vb6kIeiFSAtD21ZgWx06"
+     target="_blank">
+    🔔 Gabung Saluran WhatsApp
+  </a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
